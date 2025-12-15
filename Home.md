@@ -9,7 +9,7 @@ El método ``POST /Notify`` operación ``PostbillAgreementPayment`` habilita el 
 
 ## Respositorio Fachada de la funcionalidad:
 
-[Repositorio Fachada](https://github.com/BancoPopular/iib-fcd-SrvBillAgreementStandardPaymentFcdREST-middleware-esql)
+[Repositorio Fachada](https://github.com/gmardelg/iib-fcd-SrvBillAgreementStandardPaymentFcdREST-middleware-esql)
 
 ## Fecha Elaboracion
 
