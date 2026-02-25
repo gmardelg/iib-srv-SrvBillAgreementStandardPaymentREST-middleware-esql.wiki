@@ -2,7 +2,7 @@
 
 ## Especificación Técnica Servicio: SrvBillAgreementStandardPaymentREST - PostbillAgreementPayment
 
-## Información Mensajería
+## Informacion Mensajeria
 
 | No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
