@@ -6,7 +6,7 @@
 
 | No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
-| 1   | SrvBillAgreementStandardPaymentREST | Notificacíon de recaudos a un convenio | Sofia | Convenio | PostbillAgreementPayment1 | agreementsManagement |
+| 1   | SrvBillAgreementStandardPaymentREST | Notificacíon de recaudos a un convenio | Sofia | Convenio | PostbillAgreementPayment.yaml | agreementsManagement |
 
 ## Información del Legado
 
