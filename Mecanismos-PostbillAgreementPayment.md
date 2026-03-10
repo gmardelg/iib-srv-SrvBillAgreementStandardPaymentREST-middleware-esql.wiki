@@ -1,1140 +1,513 @@
 # Tabla de Contenido
 
-## Especificación Técnica Servicio: SrvBillAgreementStandardPaymentREST - PostbillAgreementPayment
-
+## Especificacion Tecnica Servicio: "SrvUpdateContactAccountAST - postUpdateContactAccount"
+ 
 ## Informacion Mensajeria
-
 | No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
-| 1   | SrvBillAgreementStandardPaymentREST | Notificacíon de recaudos a un convenio | Sofia | Convenio | PostbillAgreementPayment | agreementsManagement |
-
-## Información del Legado
-
-| Servicio | BillAgreementStandardPayment |
+| 1   | SrvUpdateContactAccountAST | Modificación de un contacto en la agenda de AST  | PB/BM | AST | postUpdateContactAccount | Affiliation |
+ 
+ 
+## Informacion del Legado
+ 
+| Servicio | API para Modificar un contacto en la Agenda en AST |
 | -------------------------- | -------------------------- |
-| Operación | PostbillAgreementPayment |
-| Entidad | Convenio |
-| Plataforma | Backend Convenio |
-| Protocolo | HTTPS/REST |
+| Operación | updateContact |
+| Entidad | AST |
+| Plataforma | IIB |
+| Protocolo | HTTP/HTTPS |
 | Formato | JSON |
 | Modelo Consumo | Request/Reply Síncrono |
-
+ 
 ## Contexto de exposicion Backend
-
-| Contexto                | /Notify |
-| ----------------------- | --------|
-| Seguridad               | Si |
-| Nombre MPG/WSP          | mpg.convenios.inquiries.lgy.ext |
-|  Internal/External      | External |
-| Contrato (WSDL/Swagger) | Notificacíon.yaml |
-
+ 
+| Contexto                | /cad/api/v1/contact |
+| ----------------------- | ------------------------------------------- |
+| Seguridad               | TLS 1.2 / HTTPS |
+| Nombre MPG/WSP          | mpg.ast.services.transfer.lgy.int
+|  Internal/External      | Legacy Interno |
+| Contrato (WSDL/Swagger) | contacts-api-swagger.yaml |
+ 
 ## Mapeos
-
+ 
 ## Mensaje Solicitud
-
-<table border='1' cellspacing='0' cellpadding='5'>
- <thead>
-  <tr>
-   <th colspan='14'>Mensaje Solicitud</th>
-  </tr>
-  <tr>
-   <th colspan='4'>Campo Origen<br>ESB</th>
-   <th colspan='10'>Campo Destino<br>Backend</th>
-  </tr>
-  <tr>
-   <th>Nombre</th>
-   <th>Tipo</th>
-   <th>Cardinalidad</th>
-   <th>Longitud</th>
-   <th>Nombre</th>
-   <th>Tipo</th>
-   <th>Cardinalidad</th>
-   <th>Longitud</th>
-   <th>Formato</th>
-   <th>Procedimiento</th>
-   <th>Descripción</th>
-   <th>Método de Ofuscamiento</th>
-   <th>Ejemplo</th>
-  </tr>
- </thead>
- <tbody>
-  <tr>
-   <td colspan='14'><b> Mapear Cabeceras del Mensaje Nodo Trace</b></td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-RqUID"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 30</td>
-   <td>JSON/Header/"X-RqUID"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 30</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Identificador único de la transacción.</td>
-   <td>N/A</td>
-   <td>"86861278"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-Channel"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 20</td>
-   <td>JSON/Header/"X-Channel"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 20</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Canal origen de la invocación.</td>
-   <td>N/A</td>
-   <td>"CANALES"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-CompanyId"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 10</td>
-   <td>JSON/Header/"X-CompanyId"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 10</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Código de la empresa que origina la invocación.</td>
-   <td>N/A</td>
-   <td>"0002"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-GovIssueIdentType"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>JSON/Header/"X-GovIssueIdentType"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Tipo de identificación del operador que consume el servicio.</td>
-   <td>N/A</td>
-   <td>"CC"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-IdentSerialNum"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 20</td>
-   <td>JSON/Header/"X-IdentSerialNum"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 20</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Número de identificación del operador que consume el servicio.</td>
-   <td>N/A</td>
-   <td>"79845117"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-Version"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>JSON/Header/"X-Version"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Versión de la aplicación.</td>
-   <td>N/A</td>
-   <td>"1.0"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-BankIdType"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 15</td>
-   <td>JSON/Header/"X-BankIdType"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 15</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Identificador tipo de banco.</td>
-   <td>N/A</td>
-   <td>"002"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-BankId"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 10</td>
-   <td>JSON/Header/"X-BankId"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 10</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Código identificador del banco.</td>
-   <td>N/A</td>
-   <td>"002"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-BranchId"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 20</td>
-   <td>JSON/Header/"X-BranchId"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 20</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Identificador de la Oficina /sucursal.</td>
-   <td>N/A</td>
-   <td>"040"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-BranchName"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>JSON/Header/"X-BranchName"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Nombre de la terminal.</td>
-   <td>N/A</td>
-   <td>"W010956GZQ27"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-IPAddr"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>JSON/Header/"X-IPAddr"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>IP origen de la invocación.</td>
-   <td>N/A</td>
-   <td>"192.10.20.123"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-KeyAcctId"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>JSON/Header/"X-KeyAcctId"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Identificador interno.</td>
-   <td>N/A</td>
-   <td>"2"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/trace/"X-NextDay"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>JSON/Header/"X-NextDay"</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>DateTime</td>
-   <td>Mapeo</td>
-   <td>Fecha de compensación en formato DateTime.</td>
-   <td>N/A</td>
-   <td>"2024-05-15T09:37:38"</td>
-  </tr>
-  <tr>
-   <td colspan='14'><b> Mapear buerpo del mensaje</b></td>
-  </tr>
-  <tr>
-   <td>JSON/Data/Period</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>JSON/Data/Period</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>DateTime</td>
-   <td>Mapeo</td>
-   <td>Periodo de notificación. Fecha de la Transacción en formato DateTime.</td>
-   <td>N/A</td>
-   <td>"2025-02-10T09:37:38"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/InvoiceInfo/AgrmId</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 20</td>
-   <td>JSON/Data/InvoiceInfo/AgrmId</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 20</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Id del convenio.</td>
-   <td>N/A</td>
-   <td>"3356"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/InvoiceInfo/SvcId</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 4</td>
-   <td>JSON/Data/InvoiceInfo/SvcId</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 4</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Codigo del producto</td>
-   <td>N/A</td>
-   <td>"RB00"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/InvoiceInfo/InvoiceNum</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 35</td>
-   <td>JSON/Data/InvoiceInfo/InvoiceNum</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 35</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Número de factura.</td>
-   <td>N/A</td>
-   <td>"202500105"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/InvoiceInfo/Amt</td>
-   <td>Decimal</td>
-   <td>1</td>
-   <td>Min 1 - Max 20</td>
-   <td>JSON/Data/InvoiceInfo/Amt</td>
-   <td>Decimal</td>
-   <td>1</td>
-   <td>Min 1 - Max 20</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Valor total del concepto a pagar.</td>
-   <td>N/A</td>
-   <td>264500</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/InvoiceInfo/CodeIAC</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>JSON/Data/InvoiceInfo/CodeIAC</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Código IAC del convenio.</td>
-   <td>N/A</td>
-   <td>"7709998086715"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/InvoiceInfo/ExpDt</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>JSON/Data/InvoiceInfo/ExpDt</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>Date</td>
-   <td>Mapeo</td>
-   <td>Fecha de expiración de la factura, en formato Date.</td>
-   <td>N/A</td>
-   <td>"2025-01-24"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/InvoiceInfo/PmtType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>JSON/Data/InvoiceInfo/PmtType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Tipo de pago<br>• (CH) Cheque<br>• (EF) Efectivo</td>
-   <td>N/A</td>
-   <td>"EF"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/InvoiceInfo/ChType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>JSON/Data/InvoiceInfo/ChType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Entidad del Cheque<br>• BPOP – Cheque banco popular<br>• OTHER – Cheque de otros bancos</td>
-   <td>N/A</td>
-   <td>"BPOP"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PmtReferences[]/Reference1</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>JSON/Data/PmtReferences[]/Reference1</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Referencia 1 hace parte de datos adicionales.</td>
-   <td>N/A</td>
-   <td>"202500105"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PmtReferences[]/Reference2</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>JSON/Data/PmtReferences[]/Reference2</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Referencia 2 hace parte de datos adicionales.</td>
-   <td>N/A</td>
-   <td>N/A</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PmtReferences[]/Reference3</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>JSON/Data/PmtReferences[]/Reference3</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Referencia 3 hace parte de datos adicionales.</td>
-   <td>N/A</td>
-   <td>N/A</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PmtReferences[]/Reference4</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>JSON/Data/PmtReferences[]/Reference4</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Referencia 4 hace parte de datos adicionales.</td>
-   <td>N/A</td>
-   <td>N/A</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PmtReferences[]/Reference5</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>JSON/Data/PmtReferences[]/Reference5</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 65</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Referencia 5 hace parte de datos adicionales.</td>
-   <td>N/A</td>
-   <td>N/A</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/CustId/CustIdentType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/CustId/CustIdentType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Tipo de identificación del contribuyente.</td>
-   <td>N/A</td>
-   <td>"1"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/CustId/CustIdentNum</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/CustId/CustIdentNum</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Número de identificación del contribuyente.</td>
-   <td>identificationNumber</td>
-   <td>"106246212"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PersonInfo/CustId/CustIdentType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/PersonInfo/CustId/CustIdentType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Tipo de identificación del cliente o contribuyente.<br>Nota: Cliente hace referencia a quien paga el impuesto o recaudo.</td>
-   <td>N/A</td>
-   <td>"1"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PersonInfo/CustId/CustIdentNum</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/PersonInfo/CustId/CustIdentNum</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Número de identificación del cliente o contribuyente.</td>
-   <td>identificationNumber</td>
-   <td>"106246212"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PersonInfo/CustName/FirstName</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/PersonInfo/CustName/FirstName</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Primer nombre del cliente o contribuyente.</td>
-   <td>N/A</td>
-   <td>"Andres"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PersonInfo/CustName/MiddleName</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/PersonInfo/CustName/MiddleName</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Segundo nombre del cliente o contribuyente.</td>
-   <td>N/A</td>
-   <td>"Felipe"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PersonInfo/CustName/LastName</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/PersonInfo/CustName/LastName</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Primer apellido del cliente o contribuyente.</td>
-   <td>N/A</td>
-   <td>"Arias"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PersonInfo/CustName/SecondLastName</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/PersonInfo/CustName/SecondLastName</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Segundo Apellido del cliente o contribuyente.</td>
-   <td>N/A</td>
-   <td>"Gonzalez"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PersonInfo/Addr1</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/PersonInfo/Addr1</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Dirección del cliente o contribuyente.</td>
-   <td>N/A</td>
-   <td>"Car. 3#12-28"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/PersonInfo/Desc</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/PersonInfo/Desc</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Origen de los fondos.</td>
-   <td>N/A</td>
-   <td>"Cuenta de nomina"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/AdditionalData/CustId/CustIdentType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/AdditionalData/CustId/CustIdentType</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Tipo de identificación de quien ordena el pago.</td>
-   <td>N/A</td>
-   <td>"0"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/AdditionalData/CustId/CustIdentNum</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/AdditionalData/CustId/CustIdentNum</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Número de identificación de quien ordena el pago.</td>
-   <td>identificationNumber</td>
-   <td>"139712658713"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/AdditionalData/CustName/Names</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/AdditionalData/CustName/Names</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Nombres de quien ordena el pago.</td>
-   <td>N/A</td>
-   <td>"Empresa"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/AdditionalData/CustName/Surnames</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/AdditionalData/CustName/Surnames</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Apellidos de quien ordena el pago.</td>
-   <td>N/A</td>
-   <td>"Empresa"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/AdditionalData/Addr1</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>JSON/Data/AdditionalData/Addr1</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>Min 0 - Max 255</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Dirección de quien ordena el pago.</td>
-   <td>N/A</td>
-   <td>"Car. 3A#17-28"</td>
-  </tr>
- </tbody>
+ 
+<table border="1" cellspacing="0" cellpadding="5">
+<thead>
+<tr>
+<th colspan="14">Mensaje Solicitud</th>
+</tr>
+<tr>
+<th colspan="4">Campo Origen<br>ESB</th>
+<th colspan="9">Campo Destino<br>AST</th>
+</tr>
+<tr>
+<th>Nombre</th>
+<th>Tipo</th>
+<th>Cardinalidad</th>
+<th>Longitud</th>
+<th>Nombre</th>
+<th>Tipo</th>
+<th>Cardinalidad</th>
+<th>Longitud</th>
+<th>Formato</th>
+<th>Procedimiento</th>
+<th>Descripción</th>
+<th>Método de Ofuscamiento</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>N/A</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>X-Request-ID</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>UUID</td>
+<td>Función</td>
+<td>Identificador único de la transacción enviado por el canal. Enviar como parámetro tipo Header</td>
+<td></td>
+<td>6bbcc758-549f-4735-bdc8-e6efcabdc229</td>
+</tr>
+<tr>
+<td>X-IdentSerialNum</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>X-User-ID</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Numero de identificacion de la persona que realiza la invocación. (Enviar como encabezado)</td>
+<td></td>
+<td>1029309203</td>
+</tr>
+<tr>
+<td>X-Channel</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>X-Channel</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Canal de atención (valor origen). Enviar como parámetro tipo Header</td>
+<td></td>
+<td>BM</td>
+</tr>
+<tr>
+<td>X-IPAddr</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>X-Origin-IP</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Direccion IP de origen desde la cual se genera la solicitud. (Enviar como encabezado)</td>
+<td></td>
+<td>10.2.3.4</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/ContactId</td>
+<td>Int</td>
+<td>1</td>
+<td>N/A</td>
+<td>contact_id</td>
+<td>Int</td>
+<td>1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Id de Contacto a actualizar. Enviar como parámetro tipo Path</td>
+<td></td>
+<td>10</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/GovIssueIdent/GovIssueIdentType</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>JSON/Data/contact/contact_info/id_type</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Tipo de identificación del contacto</td>
+<td></td>
+<td>CC</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/GovIssueIdent/IdentSerialNum</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>JSON/Data/contact/contact_info/id_number</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Número de identificación del contacto</td>
+<td>identificationNumber</td>
+<td>1040735986</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/ContactName</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>JSON/Data/contact/contact_info/name</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Nombre del contacto</td>
+<td></td>
+<td>Alexander</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/NickName</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>JSON/Data/contact/contact_info/nickname</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Alias del contacto</td>
+<td></td>
+<td>AlexG</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/BankId</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>JSON/Data/contact/bank/bank_code</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Código del banco destino</td>
+<td></td>
+<td>2</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>JSON/Data/contact/bank/bank_name</td>
+<td>String</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Nombre del banco destino</td>
+<td></td>
+<td>BANCO POPULAR</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/DepAcctIdTo/DepAcctId/AcctType</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>JSON/Data/contact/account/account_type</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Tipo de cuenta destino</td>
+<td></td>
+<td>AHO</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/DepAcctIdTo/DepAcctId/AcctId</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>JSON/Data/contact/account/account_number</td>
+<td>String</td>
+<td>1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Número de cuenta del contacto</td>
+<td>accountNumber</td>
+<td>500217098555</td>
+</tr>
+<tr>
+<td>JSON/Data/ContactInfo/Favorite</td>
+<td>Boolean</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>JSON/Data/contact/favorite</td>
+<td>Boolean</td>
+<td>0..1</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Mapeo</td>
+<td>Indicador de favorito</td>
+<td></td>
+<td>true</td>
+</tr>            
+</tbody>
 </table>
-
-> [!NOTE]  
-> El mapeo del Body se realiza tomando el mensaje de origen almacenado JSON/Data omitiendo el objeto trace y replicando directamente al Nodo Rest-Request, por lo tanto, no es necesario mapear cada campo individualmente para el request. (Ws estandar Banco popular)
-
-## Mensaje Respuesta
-
-### Mensaje Respuesta Exitosa
-
-<table border='1' cellspacing='0' cellpadding='5'>
- <thead>
-  <tr>
-   <th colspan='14'>Mensaje Respuesta Exitoso</th>
-  </tr>
-  <tr>
-   <th colspan='4'>Campo Origen<br>Backend</th>
-   <th colspan='10'>Campo Destino<br>ESB</th>
-  </tr>
-  <tr>
-   <th>Nombre</th>
-   <th>Tipo</th>
-   <th>Cardinalidad</th>
-   <th>Longitud</th>
-   <th>Nombre</th>
-   <th>Tipo</th>
-   <th>Cardinalidad</th>
-   <th>Longitud</th>
-   <th>Formato</th>
-   <th>Procedimiento</th>
-   <th>Descripción</th>
-   <th>Método de Ofuscamiento</th>
-   <th>Ejemplo</th>
-  </tr>
- </thead>
- <tbody>
-  <tr>
-   <td colspan='14'><b> Mapear cabeceras del Mensaje </b></td>
-  </tr>
-  <tr>
-   <td>HTTPResponseHeader/"X-ApprovalId"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>JSON/Data/Headers/"X-ApprovalId"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Mapea el número de autorización de la transacción. Si el Header no existe asigna el valor de Rquid.</td>
-   <td>N/A</td>
-   <td>"86861278"</td>
-  </tr>
-  <tr>
-   <td colspan='14'><b> Mapear cuerpo del mensaje </b></td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/StatusCode</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Código de respuesta (CTE_SUCCESSFUL).</td>
-   <td>N/A</td>
-   <td>"0"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/Severity</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Severidad de la respuesta (CTE_SEVERIDAD).</td>
-   <td>N/A</td>
-   <td>"Exitoso"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/StatusDesc</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 300</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Descripción del estado de la consulta (CTE_DESCRIPTION).</td>
-   <td>N/A</td>
-   <td>"Transacción Exitosa"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Código de respuesta del backend.</td>
-   <td>N/A</td>
-   <td>"0"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/Severity</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Severidad de la respuesta (CTE_SEVERIDAD).</td>
-   <td>N/A</td>
-   <td>"Exitoso"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 300</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 300</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Información adicional descripción del estado del servidor.</td>
-   <td>N/A</td>
-   <td>"Transacción exitosa"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/EndDt</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>Datetime</td>
-   <td>Función</td>
-   <td>Fecha y hora de finalización en formato DataTime.</td>
-   <td>N/A</td>
-   <td>"2024-05-15T09:37:38"</td>
-  </tr>
- </tbody>
+ 
+---
+ 
+## Mensaje Respuesta Exitoso
+ 
+<table border="1" cellspacing="0" cellpadding="5">
+<thead>
+<tr>
+<th colspan="4">Campo Origen<br>Backend</th>
+<th colspan="9">Campo Destino<br>ESB</th>
+</tr>
+<tr>
+<th>Nombre</th>
+<th>Tipo</th>
+<th>Cardinalidad</th>
+<th>Longitud</th>
+<th>Nombre</th>
+<th>Tipo</th>
+<th>Cardinalidad</th>
+<th>Longitud</th>
+<th>Formato</th>
+<th>Procedimiento</th>
+<th>Descripción</th>
+<th>Método de Ofuscamiento</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>X-Original-HTTP-Status-Code</td><td>String</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Código de respuesta HTTP hacia el canal</td><td></td><td>201</td>
+</tr>
+<tr>
+<td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
+<td>JSON/Data/Headers/X-RqUID</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Identificador único de la transacción</td><td></td><td>1769714479074</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Headers/X-ApprovalId</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Número de referencia de transacción</td><td></td><td>0</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/StatusCode</td><td>Int</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/ServerStatusCode</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/Severity</td><td>String</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Severidad</td><td></td><td>Info</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/StatusDesc</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Resultado</td><td></td><td>Transaccion Exitosa</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/StatusCode</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/Severity</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Severidad</td><td></td><td>Info</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Resultado</td><td></td><td>Transaccion Exitosa</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/EndDt</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>yyyy-MM-ddTHH:mm:ss.SSSS</td><td>Función</td><td>Fecha y hora actuales generadas por el BUS</td><td></td>
+<td>2026-01-29 14:21:19.065410</td>
+</tr>
+<tr>
+<td>JSON/Data/contact_id</td><td>Int</td><td>1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/ContactId</td><td>Int</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Id del contacto</td><td></td><td>10</td>
+</tr>
+<tr>
+<td>JSON/Data/contact/contact_info/name</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/ContactName</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Nombre del contacto</td><td></td><td>Alexander</td>
+</tr>
+<tr>
+<td>JSON/Data/contact/contact_info/nickname</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/NickName</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Alias del contacto</td><td></td><td>AlexG</td>
+</tr>
+<tr>
+<td>JSON/Data/contact/contact_info/id_type</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/GovIssueIdent/GovIssueIdentType</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Tipo de identificación del contacto</td><td></td><td>CC</td>
+</tr>
+<tr>
+<td>JSON/Data/contact/contact_info/id_number</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/GovIssueIdent/IdentSerialNum</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Número de identificación del contacto</td><td>identificationNumber</td><td>1040735986</td>
+</tr>
+<tr>
+<td>JSON/Data/contact/account/account_number</td><td>String</td><td>1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/DepAcctIdTo/DepAcctId/AcctId</td><td>String</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Número de cuenta del contacto</td><td>accountNumber</td><td>500217098555</td>
+</tr>
+<tr>
+<td>JSON/Data/contact/account/account_type</td><td>String</td><td>1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/DepAcctIdTo/DepAcctId/AcctType</td><td>String</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Tipo de cuenta destino</td><td></td><td>AHO</td>
+</tr>
+<tr>
+<td>JSON/Data/contact/bank/bank_code</td><td>String</td><td>1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/BankId</td><td>String</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Código del banco destino.</td><td></td><td>2</td>
+</tr>
+<tr>
+<td>JSON/Data/contact/bank/bank_name</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Nombre del banco destino.</td><td></td><td>BANCO POPULAR</td>
+</tr>
+<tr>
+<td>JSON/Data/contact/favorite</td><td>Boolean</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/ContactInfo/Favorite</td><td>Boolean</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Indicador de favorito.</td><td></td><td>true</td>
+</tr>
+</tbody>
 </table>
-
-> [!NOTE]  
-> El Header X-RqUID se recupera del mensaje original, no se relaciona métodos de recuperación propios del servicio.
-
+ 
+---
+ 
 ### Mensaje Respuesta Error
-
-<table border='1' cellspacing='0' cellpadding='5'>
- <thead>
-  <tr>
-   <th colspan='14'>Mensaje Respuesta Error</th>
-  </tr>
-  <tr>
-   <th colspan='4'>Campo Origen<br>Backend</th>
-   <th colspan='10'>Campo Destino<br>ESB</th>
-  </tr>
-  <tr>
-   <th>Nombre</th>
-   <th>Tipo</th>
-   <th>Cardinalidad</th>
-   <th>Longitud</th>
-   <th>Nombre</th>
-   <th>Tipo</th>
-   <th>Cardinalidad</th>
-   <th>Longitud</th>
-   <th>Formato</th>
-   <th>Procedimiento</th>
-   <th>Descripción</th>
-   <th>Método de Ofuscamiento</th>
-   <th>Ejemplo</th>
-  </tr>
- </thead>
- <tbody>
-  <tr>
-   <td colspan='14'><b> Mapear cabeceras del Mensaje </b></td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Headers/"X-ApprovalId"</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Mapea el número de autorización de la transacción, cuando se presenta un error el valor por defecto es “0”.</td>
-   <td>N/A</td>
-   <td>"0"</td>
-  </tr>
-  <tr>
-   <td colspan='14'><b> Mapear cuerpo del mensaje </br> IF EXISTS (JSON.Data.ResponseFault[])</b>  </td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/StatusCode</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Código de respuesta (CTE_ERROR).</td>
-   <td>N/A</td>
-   <td>"300"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/Severity</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Severidad de la respuesta (CTE_SEVERITY_ERROR).</td>
-   <td>N/A</td>
-   <td>"Error"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/StatusDesc</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 300</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Descripción del codigo de error (DESCRIPTION_ERROR1).</td>
-   <td>N/A</td>
-   <td>"No es posible procesar la transacción - problemas técnicos. Por favor intente más tarde"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Código de respuesta (CTE_ERROR).</td>
-   <td>N/A</td>
-   <td>"300"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/Severity</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Severidad de la respuesta (CTE_SEVERITY_ERROR).</td>
-   <td>N/A</td>
-   <td>"Error"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 300</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Descripción del codigo de error (CTE_DESCRIPTION_ERROR1).</td>
-   <td>N/A</td>
-   <td>"No es posible procesar la transacción - problemas técnicos. Por favor intente más tarde"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/EndDt</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>Datetime</td>
-   <td>Función</td>
-   <td>Fecha y hora de finalización en formato DataTime.</td>
-   <td>N/A</td>
-   <td>"2024-09-24T00:00:00"</td>
-  </tr>
-  <tr>
-   <td colspan='14'><b> IF NOT EXISTS (JSON.Data.ResponseFault[]) AND (JSON.Data.MsgRsHdr.Status.StatusCode) <> 0 </b>  </td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/StatusCode</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Código de respuesta (CTE_CODE_ERROR).</td>
-   <td>N/A</td>
-   <td>"100"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/Severity</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Severidad de la respuesta (CTE_SEVERITY_ERROR).</td>
-   <td>N/A</td>
-   <td>"Error"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/StatusDesc</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 300</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Descripción del codigo de error (CTE_DESCRIPTION_ERROR).</td>
-   <td>N/A</td>
-   <td>"No es posible procesar la transaccion Comuniquese con la Entidad."</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Código de respuesta del servidor.</td>
-   <td>N/A</td>
-   <td>"101"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/Severity</td>
-   <td>String</td>
-   <td>0..1</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>Constante</td>
-   <td>Severidad de la respuesta (CTE_SEVERITY_ERROR).</td>
-   <td>N/A</td>
-   <td>"Error"</td>
-  </tr>
-  <tr>
-   <td>JSON/Data/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 300</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td>
-   <td>String</td>
-   <td>1</td>
-   <td>Min 1 - Max 300</td>
-   <td>N/A</td>
-   <td>Mapeo</td>
-   <td>Descripción del codigo de error.</td>
-   <td>N/A</td>
-   <td>"Factura no existe"</td>
-  </tr>
-  <tr>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>N/A</td>
-   <td>JSON/Data/Body/MsgRsHdr/Status/EndDt</td>
-   <td>String</td>
-   <td>1</td>
-   <td>N/A</td>
-   <td>Datetime</td>
-   <td>Función</td>
-   <td>Fecha y hora de finalización en formato DataTime.</td>
-   <td>N/A</td>
-   <td>"2024-09-24T00:00:00"</td>
-  </tr>
- </tbody>
+ 
+<table border="1" cellspacing="0" cellpadding="5">
+<thead>
+<tr>
+<th colspan="4">Campo Origen<br>Backend</th>
+<th colspan="9">Campo Destino<br>ESB</th>
+</tr>
+<tr>
+<th>Nombre</th>
+<th>Tipo</th>
+<th>Cardinalidad</th>
+<th>Longitud</th>
+<th>Nombre</th>
+<th>Tipo</th>
+<th>Cardinalidad</th>
+<th>Longitud</th>
+<th>Formato</th>
+<th>Procedimiento</th>
+<th>Descripción</th>
+<th>Método de Ofuscamiento</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>X-Original-HTTP-Status-Code</td><td>String</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Código de respuesta HTTP para respuesta hacia el Canal</td><td></td><td>206</td>
+</tr>
+<tr>
+<td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
+<td>JSON/Data/Headers/X-RqUID</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Identificador único de la transacción. Tomado del cambo de encabezado HTTP X-RqUID generado al invocar la transacción</td><td></td><td>1752092880322</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Headers/X-ApprovalId</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Constante</td><td>Número de Referencia</td><td></td><td>0</td>
+</tr>
+<tr>
+<td>JSON/Data/status ó InputRoot/HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/StatusCode</td><td>Int</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Reglas condicionales</td><td>Codigo_Respuesta. Enviar "100" si no existe homologación</td><td></td><td>100</td>
+</tr>
+<tr>
+<td>JSON/Data/status ó InputRoot/HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/ServerStatusCode</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Codigo_Respuesta_del_backend</td><td></td><td>404</td>
+</tr>
+<tr>
+<td>JSON/Data/status ó InputRoot/HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/Severity</td><td>String</td><td>1</td><td>N/A</td>
+<td>N/A</td><td>Homologación</td><td>Severidad_error. Se homologa el valor del campo origen</td><td></td><td>Error</td>
+</tr>
+<tr>
+<td>JSON/Data/status ó InputRoot/HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/StatusDesc</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Homologación</td><td>Mensaje_Respuesta</td><td></td><td>No es posible procesar la transacción. Comuníquese con la Entidad.</td>
+</tr>
+<tr>
+<td>JSON/Data/status ó InputRoot/HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/StatusCode</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Homologación</td><td>Codigo_Respuesta</td><td></td><td>100</td>
+</tr>
+<tr>
+<td>JSON/Data/status ó InputRoot/HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Mapeo</td><td>Codigo_Respuesta</td><td></td><td>404</td>
+</tr>
+<tr>
+<td>JSON/Data/status ó InputRoot/HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Int</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/Severity</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Homologación</td><td>Severidad_error. Se homologa el valor del campo origen</td><td></td><td>Error</td>
+</tr>
+<tr>
+<td>JSON/Data/message ó InputRoot/HTTPResponseHeader/"X-Original-HTTP-Status-Line ó JSON/Data/status</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>N/A</td><td>Reglas condicionales</td><td>Mensaje de respuesta de AST o el Mensaje_Respuesta homologado (status)</td><td></td><td>El contacto con id: 12 no fue encontrado</td>
+</tr>
+<tr>
+<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
+<td>JSON/Data/Body/MsgRsHdr/Status/EndDt</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>yyyy-MM-ddTHH:mm:ss.SSSS</td><td>Función</td><td>Fecha y hora actual</td><td></td><td>2026-01-29 14:12:17.488969</td>
+</tr>
+</tbody>
 </table>
-
-> [!NOTE]  
-> El Header X-RqUID se recupera del mensaje original, no se relaciona métodos de recuperación propios del servicio.
-
+ 
+---
+ 
 ## Homologaciones
-
-| Nombre de la BD:          | N/A |
-| ------------------------- | ------------------- |
-| Nombre de la tabla en BD: | N/A |
-| Si se guarda en cache indicar su nombre: | N/A |
+| Nombre de la BD: | AUDITORIA |
+| ---------------- | ---------- |
+| Nombre de la tabla en BD: | ES_DETAIL_ERROR y ESB_ERROR |
+| Si se guarda en cache indicar su nombre: | ERRORS |
 | Indicar Atributo (NOM_ATTRIBUTE): | N/A |
-| Campo a homologar:        | N/A |
+| Campo a homologar: | status, "HTTPResponseHeader/X-Original-HTTP-Status-Code" ó exception.code |
