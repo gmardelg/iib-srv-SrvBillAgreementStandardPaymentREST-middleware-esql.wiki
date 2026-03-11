@@ -262,6 +262,7 @@
 </tr>            
 </tbody>
 </table>
+
 ---
 
 ## Mensaje Respuesta
@@ -404,8 +405,11 @@
 </tr>
 </tbody>
 </table>
+
 --- 
+
 ### Mensaje Respuesta Error
+
 <table border="1" cellspacing="0" cellpadding="5">
 <thead>
 <tr>
