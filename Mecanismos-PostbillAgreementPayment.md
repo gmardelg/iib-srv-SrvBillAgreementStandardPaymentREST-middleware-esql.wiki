@@ -495,8 +495,11 @@
 </tr>
 </tbody>
 </table>
+
 ---
+
 ## Homologaciones
+
 | Nombre de la BD: | AUDITORIA |
 | ---------------- | ---------- |
 | Nombre de la tabla en BD: | ESB_DETAIL_ERROR y ESB_ERROR |
