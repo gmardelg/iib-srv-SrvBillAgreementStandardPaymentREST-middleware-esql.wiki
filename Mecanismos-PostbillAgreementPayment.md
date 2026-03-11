@@ -107,7 +107,7 @@
 <td>String</td>
 <td>1</td>
 <td>N/A</td>
-<td>header/X-Origin-IP</td>
+<td>X-Origin-IP</td>
 <td>String</td>
 <td>1</td>
 <td>N/A</td>
