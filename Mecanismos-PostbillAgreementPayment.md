@@ -263,8 +263,11 @@
 </tbody>
 </table>
 ---
+
 ## Mensaje Respuesta
+
 ### Mensaje Respuesta Exitosa
+
 <table border="1" cellspacing="0" cellpadding="5">
 <thead>
 <tr>
