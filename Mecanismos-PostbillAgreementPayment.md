@@ -303,11 +303,6 @@
 </thead>
 <tbody>
 <tr>
-<td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-<td>header/X-Original-HTTP-Status-Code</td><td>String</td><td>1</td><td>N/A</td>
-<td>N/A</td><td>Constante</td><td>Código de respuesta HTTP hacia el canal</td><td></td><td>201</td>
-</tr>
-<tr>
 <td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
 <td>header/X-RqUID</td><td>String</td><td>1</td><td>N/A</td>
 <td>N/A</td><td>Mapeo</td><td>Identificador único de la transacción</td><td></td><td>1769714479074</td>
