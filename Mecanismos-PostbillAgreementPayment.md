@@ -1,12 +1,14 @@
 # Tabla de Contenido
 
 ## Especificacion Tecnica Servicio: SrvUpdateContactAccountAST - postUpdateContactAccount
+
 ## Informacion Mensajeria
 | No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
 | 1   | SrvUpdateContactAccountAST | Modificación de un contacto en la agenda de AST  | ADL (PB, BM) | AST | postUpdateContactAccount | Affiliation |
 
 ## Informacion del Legado
+
 | Servicio | API para Modificar un contacto en la Agenda en AST |
 | -------------------------- | -------------------------- |
 | Operación | updateContact |
@@ -15,15 +17,20 @@
 | Protocolo | REST |
 | Formato | JSON |
 | Modelo Consumo | Request/Reply Síncrono |
+
 ## Contexto de exposicion Backend
+
 | Contexto                | /cad/api/v1/contact |
 | ----------------------- | ------------------------------------------- |
 | Seguridad               | Si aplica |
 | Nombre MPG/WSP          | mpg.ast.services.transfer.lgy.int
 | Internal/External       | Internal |
 | Contrato (WSDL/Swagger) | contacts-api-swagger.yaml |
+
 ## Mapeos
+
 ## Mensaje Solicitud
+
 <table border="1" cellspacing="0" cellpadding="5">
 <thead>
 <tr>
@@ -66,7 +73,7 @@
 <td>6bbcc758-549f-4735-bdc8-e6efcabdc229</td>
 </tr>
 <tr>
-<td>UpdateContactAccountRequest/X-IdentSerialNum</td>
+<td>header/X-IdentSerialNum</td>
 <td>String</td>
 <td>1</td>
 <td>N/A</td>
@@ -81,7 +88,7 @@
 <td>1029309203</td>
 </tr>
 <tr>
-<td>UpdateContactAccountRequest/X-Channel</td>
+<td>Header/X-Channel</td>
 <td>String</td>
 <td>1</td>
 <td>N/A</td>
@@ -96,11 +103,11 @@
 <td>BM</td>
 </tr>
 <tr>
-<td>UpdateContactAccountRequest/X-IPAddr</td>
+<td>HEADER/X-IPAddr</td>
 <td>String</td>
 <td>1</td>
 <td>N/A</td>
-<td>X-Origin-IP</td>
+<td>header/X-Origin-IP</td>
 <td>String</td>
 <td>1</td>
 <td>N/A</td>
@@ -272,6 +279,9 @@
 <table border="1" cellspacing="0" cellpadding="5">
 <thead>
 <tr>
+<th colspan='14'>Mensaje Respuesta Exitoso</th>
+</tr>
+<tr>
 <th colspan="4">Campo Destino<br>Backend</th>
 <th colspan="9">Campo Origen<br>ESB</th>
 </tr>
@@ -299,12 +309,12 @@
 </tr>
 <tr>
 <td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
-<td>UpdateContactAccountResponse/X-RqUID</td><td>String</td><td>1</td><td>N/A</td>
+<td>header/X-RqUID</td><td>String</td><td>1</td><td>N/A</td>
 <td>N/A</td><td>Mapeo</td><td>Identificador único de la transacción</td><td></td><td>1769714479074</td>
 </tr>
 <tr>
 <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-<td>UpdateContactAccountResponse/X-ApprovalId</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>header/X-ApprovalId</td><td>String</td><td>0..1</td><td>N/A</td>
 <td>N/A</td><td>Mapeo</td><td>Número de referencia de transacción</td><td></td><td>0</td>
 </tr>
 <tr>
@@ -413,6 +423,9 @@
 <table border="1" cellspacing="0" cellpadding="5">
 <thead>
 <tr>
+<th colspan='14'>Mensaje Respuesta Erronea</th>
+</tr>
+<tr>
 <th colspan="4">Campo Destino<br>Backend</th>
 <th colspan="9">Campo Origen<br>ESB</th>
 </tr>
@@ -440,12 +453,12 @@
 </tr>
 <tr>
 <td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
-<td>UpdateContactAccountResponse/X-RqUID</td><td>String</td><td>1</td><td>N/A</td>
+<td>header/X-RqUID</td><td>String</td><td>1</td><td>N/A</td>
 <td>N/A</td><td>Mapeo</td><td>Identificador único de la transacción. Tomado del cambo de encabezado HTTP X-RqUID generado al invocar la transacción</td><td></td><td>1752092880322</td>
 </tr>
 <tr>
 <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-<td>UpdateContactAccountResponse/X-ApprovalId</td><td>String</td><td>0..1</td><td>N/A</td>
+<td>header/X-ApprovalId</td><td>String</td><td>0..1</td><td>N/A</td>
 <td>N/A</td><td>Constante</td><td>Número de Referencia</td><td></td><td>0</td>
 </tr>
 <tr>
