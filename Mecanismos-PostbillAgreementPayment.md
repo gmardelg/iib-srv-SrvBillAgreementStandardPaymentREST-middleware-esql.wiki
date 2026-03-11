@@ -443,7 +443,7 @@
 <tbody>
 <tr>
 <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-<td>X-Original-HTTP-Status-Code</td><td>String</td><td>1</td><td>N/A</td>
+<td> header/X-Original-HTTP-Status-Code</td><td>String</td><td>1</td><td>N/A</td>
 <td>N/A</td><td>Constante</td><td>Código de respuesta HTTP para respuesta hacia el Canal</td><td></td><td>206</td>
 </tr>
 <tr>
