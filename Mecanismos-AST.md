@@ -135,7 +135,7 @@
       <td>UpdateContactAccountRequest/ContactInfo/GovIssueIdent/GovIssueIdentType</td>
       <td>String</td>
       <td>0..1</td>
-      <td>N/A</td>
+      <td>Max 20 - Min 1</td>
       <td>contact/contact_info/id_type</td>
       <td>String</td>
       <td>0..1</td>
