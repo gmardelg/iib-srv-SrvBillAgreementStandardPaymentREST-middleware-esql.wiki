@@ -120,7 +120,7 @@ AST</th>
     </tr>
  <tr>
       <td>UpdateContactAccountRequest/ContactInfo/ContactId</td>
-      <td>Int</td>
+      <td>Integer</td>
       <td>1</td>
       <td>Max: 9999999999 
  Min: 1</td>
