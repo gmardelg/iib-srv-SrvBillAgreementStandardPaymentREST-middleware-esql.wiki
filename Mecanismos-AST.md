@@ -36,8 +36,10 @@
       <th colspan="14">Mensaje Solicitud</th>
     </tr>
     <tr>
-      <th colspan="4">Campo Origen<br>ESB</th>
-      <th colspan="9">Campo Destino<br>AST</th>
+      <th colspan="4">Campo Origen
+ESB</th>
+      <th colspan="9">Campo Destino
+AST</th>
     </tr>
     <tr>
       <th>Nombre</th>
@@ -116,11 +118,12 @@
       <td></td>
       <td>10.2.3.4</td>
     </tr>
-	<tr>
+ <tr>
       <td>UpdateContactAccountRequest/ContactInfo/ContactId</td>
-      <td>Integer</td>
+      <td>Int</td>
       <td>1</td>
-      <td>N/A</td>
+      <td>Max: 9999999999 
+ Min: 1</td>
       <td>contact_id</td>
       <td>Int</td>
       <td>1</td>
@@ -135,7 +138,8 @@
       <td>UpdateContactAccountRequest/ContactInfo/GovIssueIdent/GovIssueIdentType</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Min 1 - Max 2</td>
+      <td>Max: 20 
+ Min: 1</td>
       <td>contact/contact_info/id_type</td>
       <td>String</td>
       <td>0..1</td>
@@ -210,7 +214,8 @@
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td>
       <td>String</td>
       <td>0..1</td>
-      <td>N/A</td>
+      <td>Max: 20 
+ Min: 1</td>
       <td>contact/bank/bank_name</td>
       <td>String</td>
       <td>0..1</td>
@@ -218,7 +223,7 @@
       <td>N/A</td>
       <td>Mapeo</td>
       <td>Nombre del banco destino</td>
-      <td></td>
+      <td>Number</td>
       <td>BANCO POPULAR</td>
     </tr>
     <tr>
@@ -263,7 +268,7 @@
       <td>N/A</td>
       <td>Mapeo</td>
       <td>Indicador de favorito</td>
-      <td></td>
+      <td>account</td>
       <td>true</td>
     </tr>            
   </tbody>
@@ -272,17 +277,18 @@
 ---
 
 ## Mensaje Respuesta
-
 ### Mensaje Respuesta Exitosa
 
 <table border="1" cellspacing="0" cellpadding="5">
   <thead>
     <tr>
-		<th colspan='14'>Mensaje Respuesta Exitoso</th>
-		</tr>
+   <th colspan='14'>Mensaje Respuesta Exitoso</th>
+  </tr>
     <tr>
-      <th colspan="4">Campo Destino<br>Backend</th>
-      <th colspan="9">Campo Origen<br>ESB</th>
+      <th colspan="4">Campo Destino
+Backend</th>
+      <th colspan="9">Campo Origen
+ESB</th>
     </tr>
     <tr>
       <th>Nombre</th>
@@ -359,13 +365,14 @@
     </tr>
     <tr>
       <td>contact_id</td><td>Int</td><td>1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/ContactId</td><td>Int</td><td>1</td><td>N/A</td>
+      <td>UpdateContactAccountResponse/ContactInfo/ContactId</td><td>Int</td><td>1</td><td>maximum: 2 
+ minimum: 1</td>
       <td>N/A</td><td>Mapeo</td><td>Id del contacto</td><td></td><td>10</td>
     </tr>
-	 <tr>
+  <tr>
       <td>contact/contact_info/name</td><td>String</td><td>0..1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/ContactInfo/ContactName</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>N/A</td><td>Mapeo</td><td>Nombre del contacto</td><td></td><td>Alexander</td>
+      <td>N/A</td><td>Mapeo</td><td>Nombre del contacto</td><td>Number</td><td>Alexander</td>
     </tr>
     <tr>
       <td>contact/contact_info/nickname</td><td>String</td><td>0..1</td><td>N/A</td>
@@ -375,12 +382,13 @@
     <tr>
       <td>contact_info/id_type</td><td>String</td><td>0..1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/GovIssueIdentType</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>N/A</td><td>Mapeo</td><td>Tipo de identificación del contacto</td><td></td><td>CC</td>
+      <td>N/A</td><td>Mapeo</td><td>Tipo de identificación del contacto</td><td></td>identificationNumber<td>CC</td>
     </tr>
     <tr>
       <td>contact/contact_info/id_number</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/IdentSerialNum</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>N/A</td><td>Mapeo</td><td>Número de identificación del contacto</td><td>identificationNumber</td><td>1040735986</td>
+      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/IdentSerialNum</td><td>String</td><td>0..1</td><td>maximum: 20 
+ min: 1</td>
+      <td>N/A</td><td>Mapeo</td><td>Número de identificación del contacto</td><td>identification</td><td>1040735986</td>
     </tr>
     <tr>
       <td>contact/account/account_number</td><td>String</td><td>1</td><td>N/A</td>
@@ -417,11 +425,13 @@
 <table border="1" cellspacing="0" cellpadding="5">
   <thead>
     <tr>
-			<th colspan='14'>Mensaje Respuesta Erronea</th>
-		</tr>
+   <th colspan='14'>Mensaje Respuesta Erronea</th>
+  </tr>
     <tr>
-      <th colspan="4">Campo Destino<br>Backend</th>
-      <th colspan="9">Campo Origen<br>ESB</th>
+      <th colspan="4">Campo Destino
+Backend</th>
+      <th colspan="9">Campo Origen
+ESB</th>
     </tr>
     <tr>
       <th>Nombre</th>
@@ -501,7 +511,7 @@
 ---
 
 ## Homologaciones
-			
+   
 | Nombre de la BD: | AUDITORIA |
 | ---------------- | ---------- |
 | Nombre de la tabla en BD: | ESB_DETAIL_ERROR y ESB_ERROR |
