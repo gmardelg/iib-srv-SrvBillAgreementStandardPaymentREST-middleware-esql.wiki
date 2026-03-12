@@ -108,7 +108,7 @@ AST</th>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>header/X-Origin-IP</td>
+      <td>header/X-Origin-IPflase</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -124,7 +124,7 @@ AST</th>
       <td>1</td>
       <td>Max: 9999999999 
  Min: 1</td>
-      <td>contact_id</td>
+      <td>contact_idfalse</td>
       <td>Int</td>
       <td>1</td>
       <td>N/A</td>
@@ -140,7 +140,7 @@ AST</th>
       <td>0..1</td>
       <td>Max: 20 
  Min: 1</td>
-      <td>contact/contact_info/id_type</td>
+      <td>contact/contact_info/id_typefales</td>
       <td>String</td>
       <td>0..1</td>
       <td>N/A</td>
@@ -155,7 +155,7 @@ AST</th>
       <td>String</td>
       <td>0..1</td>
       <td>N/A</td>
-      <td>contact/contact_info/id_number</td>
+      <td>contact/contact_info/id_numberfalse</td>
       <td>String</td>
       <td>0..1</td>
       <td>N/A</td>
@@ -170,7 +170,7 @@ AST</th>
       <td>String</td>
       <td>0..1</td>
       <td>N/A</td>
-      <td>contact/contact_info/name</td>
+      <td>contact/contact_info/namefalse</td>
       <td>Int</td>
       <td>0..1</td>
       <td>N/A</td>
@@ -185,7 +185,7 @@ AST</th>
       <td>String</td>
       <td>0..1</td>
       <td>N/A</td>
-      <td>contact/contact_info/nickname</td>
+      <td>contact/contact_info/nicknamefalse</td>
       <td>boolean</td>
       <td>0..1</td>
       <td>N/A</td>
@@ -200,7 +200,7 @@ AST</th>
       <td>Int</td>
       <td>1</td>
       <td>N/A</td>
-      <td>contact/bank/bank_code</td>
+      <td>contact/bank/bank_codefalse</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -216,7 +216,7 @@ AST</th>
       <td>0..1</td>
       <td>Max: 20 
  Min: 1</td>
-      <td>contact/bank/bank_name</td>
+      <td>contact/bank/bank_namefalse</td>
       <td>String</td>
       <td>0..1</td>
       <td>N/A</td>
@@ -231,7 +231,7 @@ AST</th>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>contact/account/account_type</td>
+      <td>contact/account/account_typefalse</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -246,14 +246,14 @@ AST</th>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>contact/account/account_number</td>
+      <td>contact/account/account_numberfalse</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
       <td>Número de cuenta del contacto</td>
-      <td>accountNumber</td>
+      <td>accountNumberfalse</td>
       <td>500217098555</td>
     </tr>
     <tr>
@@ -261,7 +261,7 @@ AST</th>
       <td>Boolean</td>
       <td>0..1</td>
       <td>N/A</td>
-      <td>contact/favorite</td>
+      <td>contact/favoritefalse</td>
       <td>Boolean</td>
       <td>0..1</td>
       <td>N/A</td>
