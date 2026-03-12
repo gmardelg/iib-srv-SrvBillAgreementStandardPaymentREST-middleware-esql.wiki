@@ -118,7 +118,7 @@
     </tr>
 	<tr>
       <td>UpdateContactAccountRequest/ContactInfo/ContactId</td>
-      <td>Int</td>
+      <td>Integer</td>
       <td>1</td>
       <td>N/A</td>
       <td>contact_id</td>
