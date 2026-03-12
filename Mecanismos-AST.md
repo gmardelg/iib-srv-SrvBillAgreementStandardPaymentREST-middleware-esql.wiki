@@ -79,7 +79,7 @@ AST</th>
       <td>1</td>
       <td>N/A</td>
       <td>X-User-ID</td>
-      <td>String</td>
+      <td>Int</td>
       <td>1</td>
       <td>N/A</td>
       <td>N/A</td>
