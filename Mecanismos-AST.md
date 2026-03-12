@@ -65,7 +65,7 @@ AST</th>
       <td>N/A</td>
       <td>X-Request-ID</td>
       <td>String</td>
-      <td>0..1</td>
+      <td>14</td>
       <td>N/A</td>
       <td>UUID</td>
       <td>Función</td>
@@ -80,7 +80,7 @@ AST</th>
       <td>N/A</td>
       <td>X-User-ID</td>
       <td>Int</td>
-      <td>1</td>
+      <td>13</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -95,7 +95,7 @@ AST</th>
       <td>N/A</td>
       <td>X-Channel</td>
       <td>String</td>
-      <td>1</td>
+      <td>12</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -110,7 +110,7 @@ AST</th>
       <td>N/A</td>
       <td>header/X-Origin-IPflase</td>
       <td>String</td>
-      <td>1</td>
+      <td>11</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -126,7 +126,7 @@ AST</th>
  Min: 1</td>
       <td>contact_idfalse</td>
       <td>Int</td>
-      <td>1</td>
+      <td>10</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -142,7 +142,7 @@ AST</th>
  Min: 1</td>
       <td>contact/contact_info/id_typefales</td>
       <td>String</td>
-      <td>0..1</td>
+      <td>9</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -157,7 +157,7 @@ AST</th>
       <td>N/A</td>
       <td>contact/contact_info/id_numberfalse</td>
       <td>String</td>
-      <td>0..1</td>
+      <td>8</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -172,7 +172,7 @@ AST</th>
       <td>N/A</td>
       <td>contact/contact_info/namefalse</td>
       <td>Int</td>
-      <td>0..1</td>
+      <td>7</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -187,7 +187,7 @@ AST</th>
       <td>N/A</td>
       <td>contact/contact_info/nicknamefalse</td>
       <td>boolean</td>
-      <td>0..1</td>
+      <td>6</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -202,7 +202,7 @@ AST</th>
       <td>N/A</td>
       <td>contact/bank/bank_codefalse</td>
       <td>String</td>
-      <td>1</td>
+      <td>5</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -218,7 +218,7 @@ AST</th>
  Min: 1</td>
       <td>contact/bank/bank_namefalse</td>
       <td>String</td>
-      <td>0..1</td>
+      <td>4</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -233,7 +233,7 @@ AST</th>
       <td>N/A</td>
       <td>contact/account/account_typefalse</td>
       <td>String</td>
-      <td>1</td>
+      <td>3</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -248,7 +248,7 @@ AST</th>
       <td>N/A</td>
       <td>contact/account/account_numberfalse</td>
       <td>String</td>
-      <td>1</td>
+      <td>2</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -263,7 +263,7 @@ AST</th>
       <td>N/A</td>
       <td>contact/favoritefalse</td>
       <td>Boolean</td>
-      <td>0..1</td>
+      <td>1</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
