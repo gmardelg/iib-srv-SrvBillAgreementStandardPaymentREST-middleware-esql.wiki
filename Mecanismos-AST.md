@@ -91,7 +91,7 @@ AST</th>
     <tr>
       <td>Header/X-Channel</td>
       <td>String</td>
-      <td>1</td>
+      <td>0..1</td>
       <td>N/A</td>
       <td>X-Channel</td>
       <td>String</td>
