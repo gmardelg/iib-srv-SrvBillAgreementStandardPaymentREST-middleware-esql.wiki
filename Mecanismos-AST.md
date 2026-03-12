@@ -272,12 +272,13 @@
 ---
 
 ## Mensaje Respuesta
+
 ### Mensaje Respuesta Exitosa
 
 <table border="1" cellspacing="0" cellpadding="5">
   <thead>
     <tr>
-			<th colspan='14'>Mensaje Respuesta Exitoso</th>
+		<th colspan='14'>Mensaje Respuesta Exitoso</th>
 		</tr>
     <tr>
       <th colspan="4">Campo Destino<br>Backend</th>
@@ -300,11 +301,6 @@
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>X-Original-HTTP-Status-Code</td><td>String</td><td>1</td><td>N/A</td>
-      <td>N/A</td><td>Constante</td><td>Código de respuesta HTTP hacia el canal</td><td></td><td>201</td>
-    </tr>
     <tr>
       <td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
       <td>header/X-RqUID</td><td>String</td><td>1</td><td>N/A</td>
@@ -444,11 +440,6 @@
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>X-Original-HTTP-Status-Code</td><td>String</td><td>1</td><td>N/A</td>
-      <td>N/A</td><td>Constante</td><td>Código de respuesta HTTP para respuesta hacia el Canal</td><td></td><td>206</td>
-    </tr>
     <tr>
       <td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
       <td>header/X-RqUID</td><td>String</td><td>1</td><td>N/A</td>
