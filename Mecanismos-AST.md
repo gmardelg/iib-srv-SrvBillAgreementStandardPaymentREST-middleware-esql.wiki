@@ -264,7 +264,7 @@ AST</th>
       <td>contact/favorite</td>
       <td>Boolean</td>
       <td>1</td>
-      <td>N/A</td>
+      <td>Max: 20 Min: 1</td>
       <td>N/A</td>
       <td>Mapeo</td>
       <td>Indicador de favorito</td>
