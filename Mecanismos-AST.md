@@ -57,21 +57,6 @@
   </thead>
   <tbody>
     <tr>
-      <td>X-Request-ID</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>N/A</td>
-      <td>X-Request-ID</td>
-      <td>String</td>
-      <td>0..1</td>
-      <td>N/A</td>
-      <td>UUID</td>
-      <td>Función</td>
-      <td>Identificador único de la transacción enviado por el canal. Enviar como parámetro tipo Header</td>
-      <td></td>
-      <td>6bbcc758-549f-4735-bdc8-e6efcabdc229</td>
-    </tr>
-    <tr>
       <td>N/A</td>
       <td>N/A</td>
       <td>N/A</td>
