@@ -136,7 +136,7 @@ AST</th>
     <tr>
       <td>UpdateContactAccountRequest/ContactInfo/GovIssueIdent/GovIssueIdentType</td>
       <td>String</td>
-      <td>0..1</td>
+      <td>1</td>
       <td>N/AA</td>
       <td>contact/contact_info/id_type</td>
       <td>String</td>
@@ -151,7 +151,7 @@ AST</th>
     <tr>
       <td>UpdateContactAccountRequest/ContactInfo/GovIssueIdent/IdentSerialNum</td>
       <td>String</td>
-      <td>0..1</td>
+      <td>1</td>
       <td>N/A</td>
       <td>contact/contact_info/id_number</td>
       <td>String</td>
@@ -166,7 +166,7 @@ AST</th>
     <tr>
       <td>UpdateContactAccountRequest/ContactInfo/ContactName</td>
       <td>String</td>
-      <td>0..1</td>
+      <td>1</td>
       <td>Min 1  Max: 40</td>
       <td>contact/contact_info/name</td>
       <td>String</td>
