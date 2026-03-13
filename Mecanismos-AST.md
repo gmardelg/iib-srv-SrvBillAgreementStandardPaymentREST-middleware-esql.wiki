@@ -488,7 +488,7 @@ ESB</th>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/EndDt</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>N/A</td><td>Función</td><td>Fecha y hora actual</td><td></td><td>2026-01-29 14:12:17.488969</td>
+      <td>N/A</td><td>Función</td><td></td><td></td><td>2026-01-29 14:12:17.488969</td>
     </tr>
   </tbody>
 </table>
