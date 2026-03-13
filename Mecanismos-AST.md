@@ -196,7 +196,7 @@ AST</th>
     <tr>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/BankId</td>
       <td>String</td>
-      <td>1</td>
+      <td>0..1</td>
       <td>N/A</td>
       <td>contact/bank/bank_code</td>
       <td>String</td>
@@ -211,7 +211,7 @@ AST</th>
     <tr>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td>
       <td>String</td>
-      <td>01</td>
+      <td>1</td>
       <td></td>
       <td>contact/bank/bank_name</td>
       <td>String</td>
@@ -241,7 +241,7 @@ AST</th>
     <tr>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/AcctId</td>
       <td>String</td>
-      <td>1</td>
+      <td>0..1</td>
       <td>N/A</td>
       <td>contact/account/account_number</td>
       <td>String</td>
@@ -256,7 +256,7 @@ AST</th>
     <tr>
       <td>UpdateContactAccountRequest/ContactInfo/Favorite</td>
       <td>Boolean</td>
-      <td>0..1</td>
+      <td>1</td>
       <td>Min 1  Max: 5</td>
       <td>contact/favorite</td>
       <td>Boolean</td>
