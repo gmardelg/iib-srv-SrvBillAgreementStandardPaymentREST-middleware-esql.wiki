@@ -97,7 +97,16 @@ AST</th>
       <td>String</td>
       <td>12</td>
       <td>N/A</td>
-      <td>N/A</td>
+      <td><html>
+<body>
+<!--StartFragment-->
+yyyy-MM-ddTHH:mm:ss.SSSS
+--
+
+
+<!--EndFragment-->
+</body>
+</html></td>
       <td>Mapeo</td>
       <td> </td>
       <td></td>
