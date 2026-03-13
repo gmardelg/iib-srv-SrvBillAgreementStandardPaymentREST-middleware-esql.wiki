@@ -82,7 +82,7 @@ AST</th>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>N/A</td>
+      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
       <td>Mapeo</td>
       <td>Numero de identificacion de la persona que realiza la invocación. (Enviar como encabezado)</td>
       <td></td>
