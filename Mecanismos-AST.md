@@ -70,7 +70,7 @@ AST</th>
       <td>UUID</td>
       <td>Función</td>
       <td></td>
-      <td></td>
+      <td>feliz</td>
       <td>6bbcc758-549f-4735-bdc8-e6efcabdc229</td>
     </tr>
     <tr>
@@ -85,7 +85,7 @@ AST</th>
       <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
       <td>Mapeo</td>
       <td></td>
-      <td></td>
+      <td>feliz</td>
       <td>1029309203</td>
     </tr>
     <tr>
@@ -100,7 +100,7 @@ AST</th>
       <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
       <td>Mapeo</td>
       <td></td>
-      <td></td>
+      <td>no</td>
       <td>BM</td>
     </tr>
     <tr>
@@ -115,7 +115,7 @@ AST</th>
       <td>N/A</td>
       <td>Constante</td>
       <td></td>
-      <td></td>
+      <td>cumple</td>
       <td>10.2.3.4</td>
     </tr>
  <tr>
