@@ -357,7 +357,7 @@ ESB</th>
     </tr>
     <tr>
       <td>contact_id</td><td>Integer</td><td>1</td><td>Min 1  Max: 32</td>
-      <td>UpdateContactAccountResponse/ContactInfo/ContactId</td><td>Int</td><td>1</td><td>Min 1  Max: 12</td>
+      <td>UpdateContactAccountResponse/ContactInfo/ContactId</td><td>Int</td><td>1</td><td>Minimun 1 - Max: 12</td>
       <td>N/A</td><td>Mapeo</td><td>Id del contacto</td><td></td><td>10</td>
     </tr>
   <tr>
