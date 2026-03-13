@@ -448,12 +448,12 @@ ESB</th>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusCode</td><td>Integer</td><td>1</td><td>N/A</td>
-      <td>N/A</td><td>Reglas condicionales</td><td>Codigo_Respuesta. Enviar "100" si no existe homologación</td><td></td><td>100</td>
+      <td>N/A</td><td>Reglas condicionales</td><td></td><td></td><td>100</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Int</td><td>0..1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/ServerStatusCode</td><td>Integer</td><td>0</td><td>N/A</td>
-      <td>N/A</td><td>Mapeo</td><td>Codigo_Respuesta_del_backend</td><td></td><td>404</td>
+      <td>N/A</td><td>Mapeo</td><td></td><td></td><td>404</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Int</td><td>1</td><td>N/A</td>
@@ -463,7 +463,7 @@ ESB</th>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>0..1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusDesc</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>N/A</td><td>Homologación</td><td>Mensaje_Respuesta</td><td></td><td>No es posible procesar la transacción. Comuníquese con la Entidad.</td>
+      <td>N/A</td><td>Homologación</td><td>Mensaje_Respuesta</td><td></td><td></td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>0..1</td><td>N/A</td>
