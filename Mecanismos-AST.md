@@ -473,7 +473,7 @@ ESB</th>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>0..1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td><td>Integer</td><td>0..1</td><td>N/A</td>
-      <td>N/A</td><td>Mapeo</td><td>Codigo_Respuesta</td><td>accounnumber</td><td>404</td>
+      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td><td>Mapeo</td><td>Codigo_Respuesta</td><td>accounnumber</td><td>404</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>0..1</td><td>N/A</td>
