@@ -75,7 +75,7 @@ AST</th>
     </tr>
     <tr>
       <td>header/X-IdentSerialNum</td>
-      <td>String</td>
+      <td>Integer</td>
       <td>1</td>
       <td>N/A</td>
       <td>X-User-ID</td>
@@ -90,7 +90,7 @@ AST</th>
     </tr>
     <tr>
       <td>Header/X-Channel</td>
-      <td>String</td>
+      <td>Integer</td>
       <td>1</td>
       <td>Min 1  Max: 0</td>
       <td>/X-Channel</td>
@@ -105,7 +105,7 @@ AST</th>
     </tr>
     <tr>
       <td>HEADER/X-IPAddr</td>
-      <td>String</td>
+      <td>Integer</td>
       <td>1</td>
       <td>N/A</td>
       <td>header/X-Origin-IP</td>
