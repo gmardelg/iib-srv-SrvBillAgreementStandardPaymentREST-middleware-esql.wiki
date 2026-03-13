@@ -92,7 +92,7 @@ AST</th>
       <td>Header/X-Channel</td>
       <td>String</td>
       <td>1</td>
-      <td>Min: 1 - Max: 20</td>
+      <td>Min 1 - Max 20</td>
       <td>X-Channel</td>
       <td>String</td>
       <td>1</td>
@@ -107,7 +107,7 @@ AST</th>
       <td>HEADER/X-IPAddr</td>
       <td>String</td>
       <td>1</td>
-      <td>Min: 1 - Max: 15</td>
+      <td>Min 1 - Max 15</td>
       <td>header/X-Origin-IP</td>
       <td>String</td>
       <td>1</td>
@@ -122,7 +122,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/ContactId</td>
       <td>Integer</td>
       <td>1</td>
-      <td>Min: 1 - Max: 9999999999</td>
+      <td>Min 1 - Max 9999999999</td>
       <td>contact_id</td>
       <td>Integer</td>
       <td>1</td>
@@ -137,7 +137,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/GovIssueIdent/GovIssueIdentType</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Min: 1 - Max: 9</td>
+      <td>Min 1 - Max 9</td>
       <td>contact/contact_info/id_type</td>
       <td>String</td>
       <td>0..1</td>
@@ -152,7 +152,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/GovIssueIdent/IdentSerialNum</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Min: 1 - Max: 20</td>
+      <td>Min 1 - Max 20</td>
       <td>contact/contact_info/id_number</td>
       <td>String</td>
       <td>0..1</td>
@@ -167,7 +167,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/ContactName</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Min: 1 - Max: 99</td>
+      <td>Min 1 - Max 99</td>
       <td>contact/contact_info/name</td>
       <td>String</td>
       <td>0..1</td>
@@ -182,7 +182,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/NickName</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Min: 1 - Max: 99</td>
+      <td>Min 1 - Max 99</td>
       <td>contact/contact_info/nickname</td>
       <td>String</td>
       <td>0..1</td>
@@ -197,7 +197,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/BankId</td>
       <td>String</td>
       <td>1</td>
-      <td>Min: 1 - Max: 9</td>
+      <td>Min 1 - Max 9</td>
       <td>contact/bank/bank_code</td>
       <td>String</td>
       <td>1</td>
@@ -212,7 +212,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Min: 1 - Max: 99</td>
+      <td>Min 1 - Max 99</td>
       <td>contact/bank/bank_name</td>
       <td>String</td>
       <td>0..1</td>
@@ -227,7 +227,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/AcctType</td>
       <td>String</td>
       <td>1</td>
-      <td>Min: 1 - Max: 3</td>
+      <td>Min 1 - Max 3</td>
       <td>contact/account/account_type</td>
       <td>String</td>
       <td>1</td>
@@ -242,7 +242,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/AcctId</td>
       <td>String</td>
       <td>1</td>
-      <td>Min: 1 - Max: 25</td>
+      <td>Min 1 - Max 25</td>
       <td>contact/account/account_number</td>
       <td>String</td>
       <td>1</td>
