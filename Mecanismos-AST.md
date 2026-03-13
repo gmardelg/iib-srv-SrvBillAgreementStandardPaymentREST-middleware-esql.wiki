@@ -63,7 +63,7 @@ AST</th>
       <td>N/A</td>
       <td>N/A</td>
       <td>N/A</td>
-      <td>Json/Data/X-Request-ID</td>
+      <td>X-Request-ID</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -74,7 +74,7 @@ AST</th>
       <td>6bbcc758-549f-4735-bdc8-e6efcabdc229</td>
     </tr>
     <tr>
-      <td>Json/Data/header/X-IdentSerialNum</td>
+      <td>header/X-IdentSerialNum</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -89,11 +89,11 @@ AST</th>
       <td>1029309203</td>
     </tr>
     <tr>
-      <td>Json/Data/Header/X-Channel</td>
+      <td>Header/X-Channel</td>
       <td>String</td>
       <td>1</td>
       <td>Min 1  Max: 0</td>
-      <td>Json/Data/X-Channel</td>
+      <td>/X-Channel</td>
       <td>String</td>
       <td>0</td>
       <td>N/A</td>
@@ -198,7 +198,7 @@ AST</th>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
-      <td>Json/Data/contact/bank/bank_code</td>
+      <td>contact/bank/bank_code</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -213,7 +213,7 @@ AST</th>
       <td>String</td>
       <td>01</td>
       <td></td>
-      <td>Json/Data/contact/bank/bank_name</td>
+      <td>contact/bank/bank_name</td>
       <td>String</td>
       <td>0..1</td>
       <td>N/A</td>
@@ -239,7 +239,7 @@ AST</th>
       <td>AHO</td>
     </tr>
     <tr>
-      <td>Json/Data/UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/AcctId</td>
+      <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/AcctId</td>
       <td>String</td>
       <td>1</td>
       <td>N/A</td>
@@ -254,7 +254,7 @@ AST</th>
       <td>500217098555</td>
     </tr>
     <tr>
-      <td>Json/Data/UpdateContactAccountRequest/ContactInfo/Favorite</td>
+      <td>UpdateContactAccountRequest/ContactInfo/Favorite</td>
       <td>Boolean</td>
       <td>0..1</td>
       <td>Min 1  Max: 5</td>
@@ -356,7 +356,7 @@ ESB</th>
       <td>2026-01-29 14:21:19.065410</td>
     </tr>
     <tr>
-      <td>Json/Data/contact_id</td><td>Integer</td><td>1</td><td>Min 1  Max: 32</td>
+      <td>contact_id</td><td>Integer</td><td>1</td><td>Min 1  Max: 32</td>
       <td>UpdateContactAccountResponse/ContactInfo/ContactId</td><td>Int</td><td>1</td><td>Min 1  Max: 12</td>
       <td>N/A</td><td>Mapeo</td><td>Id del contacto</td><td></td><td>10</td>
     </tr>
@@ -371,7 +371,7 @@ ESB</th>
       <td>N/A</td><td>Mapeo</td><td>Alias del contacto</td><td></td><td>AlexG</td>
     </tr>
     <tr>
-      <td>Json/Data/contact_info/id_type</td><td>String</td><td>01</td><td>N/A</td>
+      <td>contact_info/id_type</td><td>String</td><td>01</td><td>N/A</td>
       <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/GovIssueIdentType</td><td>String</td><td>0..1</td><td>N/A</td>
       <td>N/A</td><td>Mapeo</td><td>Tipo de identificación del contacto</td><td>identificationNumber</td><td>CC</td>
     </tr>
@@ -381,7 +381,7 @@ ESB</th>
       <td>N/A</td><td>Mapeo</td><td>Número de identificación del contacto</td><td>identificationNumber</td><td>1040735986</td>
     </tr>
     <tr>
-      <td>Json/Data/contact/account/account_number</td><td>String</td><td>1</td><td>N/A</td>
+      <td>contact/account/account_number</td><td>String</td><td>1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/AcctId</td><td>String</td><td>1</td><td>N/A</td>
       <td>N/A</td><td>Mapeo</td><td>Número de cuenta del contacto</td><td>accountNumber</td><td>500217098555</td>
     </tr>
@@ -391,12 +391,12 @@ ESB</th>
       <td>N/A</td><td>Mapeo</td><td>Tipo de cuenta destino</td><td></td><td>AHO</td>
     </tr>
     <tr>
-      <td>Json/Data/contact/bank/bank_code</td><td>String</td><td>1</td><td>N/A</td>
+      <td>contact/bank/bank_code</td><td>String</td><td>1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/BankId</td><td>String</td><td>1</td><td>N/A</td>
       <td>N/A</td><td>Mapeo</td><td>Código del banco destino.</td><td></td><td>2</td>
     </tr>
     <tr>
-      <td>Json/Data/contact/bank/bank_name</td><td>String</td><td>0..1</td><td>N/A</td>
+      <td>contact/bank/bank_name</td><td>String</td><td>0..1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td><td>String</td><td>1</td><td>N/A</td>
       <td>N/A</td><td>Mapeo</td><td>Nombre del banco destino.</td><td></td><td>BANCO POPULAR</td>
     </tr>
