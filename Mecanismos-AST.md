@@ -122,8 +122,8 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/ContactId</td>
       <td>Integer</td>
       <td>1</td>
-      <td>Max: 9999999999 
- Min: 1</td>
+      <td>Max 9999999999 -
+ Min 1</td>
       <td>contact_id</td>
       <td>Int</td>
       <td>10</td>
@@ -138,8 +138,8 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/GovIssueIdent/GovIssueIdentType</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Max: 20 
- Min: 1</td>
+      <td>Max 20 -
+ Min 1</td>
       <td>contact/contact_info/id_typefales</td>
       <td>String</td>
       <td>9</td>
@@ -214,8 +214,8 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Max: 20 
- Min: 1</td>
+      <td>Max 20 -
+ Min 1</td>
       <td>contact/bank/bank_name</td>
       <td>String</td>
       <td>4</td>
@@ -260,7 +260,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/Favorite</td>
       <td>Boolean</td>
       <td>0..1</td>
-      <td>Max: 20 Min: 1</td>
+      <td>Max 20 - Min 1</td>
       <td>contact/favorite</td>
       <td>Boolean</td>
       <td>1</td>
