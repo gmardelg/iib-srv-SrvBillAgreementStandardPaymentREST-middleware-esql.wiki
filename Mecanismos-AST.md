@@ -137,7 +137,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/GovIssueIdent/GovIssueIdentType</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Min 1 - Max 20</td>
+      <td>Min 1 - Max 9</td>
       <td>contact/contact_info/id_typefales</td>
       <td>String</td>
       <td>9</td>
@@ -212,7 +212,7 @@ AST</th>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td>
       <td>String</td>
       <td>0..1</td>
-      <td>Min 1 - Max 20</td>
+      <td>Min 1 - Max 99</td>
       <td>contact/bank/bank_name</td>
       <td>String</td>
       <td>4</td>
