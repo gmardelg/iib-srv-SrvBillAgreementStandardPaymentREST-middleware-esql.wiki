@@ -97,7 +97,7 @@ AST</th>
       <td>String</td>
       <td>0</td>
       <td>N/A</td>
-      <td>N/A</td>
+      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
       <td>Mapeo</td>
       <td>Canal de atención (valor origen). Enviar como parámetro tipo Header</td>
       <td></td>
