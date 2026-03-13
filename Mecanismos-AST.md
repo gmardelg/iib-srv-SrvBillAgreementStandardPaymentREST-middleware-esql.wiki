@@ -316,8 +316,8 @@ ESB</th>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/ServerStatusCode</td><td>Integer</td><td>1</td><td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
-      <td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/ServerStatusCode</td><td>Integer</td><td>1</td><td>N/A</td>
+      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
