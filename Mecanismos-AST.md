@@ -79,7 +79,7 @@ AST</th>
       <td>1</td>
       <td>N/A</td>
       <td>X-User-ID</td>
-      <td>Int</td>
+      <td>String</td>
       <td>13</td>
       <td>N/A</td>
       <td>N/A</td>
@@ -124,7 +124,7 @@ AST</th>
       <td>1</td>
       <td>Min 1 - Max 9999999999</td>
       <td>contact_id</td>
-      <td>Int</td>
+      <td>Integer</td>
       <td>10</td>
       <td>N/A</td>
       <td>N/A</td>
@@ -169,7 +169,7 @@ AST</th>
       <td>0..1</td>
       <td>N/A</td>
       <td>contact/contact_info/name</td>
-      <td>Int</td>
+      <td>String</td>
       <td>7</td>
       <td>N/A</td>
       <td>N/A</td>
@@ -180,12 +180,12 @@ AST</th>
     </tr>
     <tr>
       <td>UpdateContactAccountRequest/ContactInfo/NickName</td>
-      <td>String</td>
+      <td>boolean</td>
       <td>0..1</td>
       <td>N/A</td>
       <td>contact/contact_info/nickname</td>
       <td>boolean</td>
-      <td>6</td>
+      <td>0..1</td>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
@@ -195,11 +195,11 @@ AST</th>
     </tr>
     <tr>
       <td>UpdateContactAccountRequest/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/BankId</td>
-      <td>Int</td>
+      <td>Integer</td>
       <td>1</td>
       <td>N/A</td>
       <td>contact/bank/bank_code</td>
-      <td>String</td>
+      <td>Integer</td>
       <td>5</td>
       <td>N/A</td>
       <td>N/A</td>
