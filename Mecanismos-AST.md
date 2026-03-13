@@ -441,13 +441,13 @@ ESB</th>
   </thead>
   <tbody>
     <tr>
-      <td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
-      <td>header/X-RqUID</td><td>String</td><td>1</td><td>N/A</td>
+      <td>X-Rquid</td><td>String</td><td>0</td><td>N/A</td>
+      <td>header/X-RqUID</td><td>String</td><td>0</td><td>N/A</td>
       <td>N/A</td><td>Mapeo</td><td>Identificador único de la transacción. Tomado del cambo de encabezado HTTP X-RqUID generado al invocar la transacción</td><td></td><td>1752092880322</td>
     </tr>
     <tr>
-      <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusCode</td><td>Integer</td><td>1</td><td>N/A</td>
+      <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>0</td><td>N/A</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusCode</td><td>Integer</td><td>0</td><td>N/A</td>
       <td>N/A</td><td>Reglas condicionales</td><td></td><td></td><td>100</td>
     </tr>
     <tr>
