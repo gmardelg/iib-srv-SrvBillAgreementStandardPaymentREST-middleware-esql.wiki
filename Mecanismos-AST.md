@@ -316,23 +316,23 @@ ESB</th>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/ServerStatusCode</td><td>Integer</td><td>1</td><td>N/A</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/ServerStatusCode</td><td>Integer</td><td>1</td><td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
       <td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/Severity</td><td>String</td><td>1</td><td>N/A</td>
-      <td>N/A</td><td>Constante</td><td>Severidad</td><td></td><td>Info</td>
+      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td><td>Constante</td><td>Severidad</td><td></td><td>Info</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusDesc</td><td>String</td><td>1</td><td>N/A</td>
-      <td>N/A</td><td>casteo</td><td>Resultado</td><td></td><td>Transaccion Exitosa</td>
+      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td><td>casteo</td><td>Resultado</td><td></td><td>Transaccion Exitosa</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusCode</td><td>Int</td><td>1</td><td>N/A</td>
-      <td>N/A</td><td>homologacion</td><td>Código de respuesta</td><td></td><td>0</td>
+      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td><td>homologacion</td><td>Código de respuesta</td><td></td><td>0</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
