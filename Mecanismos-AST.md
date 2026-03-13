@@ -322,7 +322,7 @@ ESB</th>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/Severity</td><td>String</td><td>1</td><td>N/A</td>
-      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td><td>Constante</td><td>Severidad</td><td></td><td>Info</td>
+      <td>N/A</td><td>Constante</td><td>Severidad</td><td></td><td>Info</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
