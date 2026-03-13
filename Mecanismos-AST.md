@@ -463,12 +463,12 @@ ESB</th>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>0..1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusDesc</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>N/A</td><td>Casteo</td><td>Mensaje_Respuesta</td><td></td><td></td>
+      <td>N/A</td><td>Mapeo</td><td>Mensaje_Respuesta</td><td></td><td></td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>0..1</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusCode</td><td>Integer</td><td>0...1</td><td>N/A</td>
-      <td>N/A</td><td>Casteo</td><td>Codigo_Respuesta</td><td></td><td>100</td>
+      <td>N/A</td><td>Mapeo</td><td>Codigo_Respuesta</td><td></td><td>100</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>Integer</td><td>0..1</td><td>N/A</td>
