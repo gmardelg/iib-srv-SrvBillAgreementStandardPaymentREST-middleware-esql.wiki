@@ -67,7 +67,7 @@ AST</th>
       <td>String</td>
       <td>14</td>
       <td>N/A</td>
-      <td>UUID</td>
+      <td>NO UUID IABIAS</td>
       <td>Función</td>
       <td> </td>
       <td></td>
