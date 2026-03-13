@@ -306,47 +306,47 @@ ESB</th>
   <tbody>
     <tr>
       <td>X-Rquid</td><td>String</td><td>N/A</td><td>N/A</td>
-      <td>header/X-RqUID</td><td>String</td><td>1</td><td>Min: 1 - Max: 32</td>
+      <td>header/X-RqUID</td><td>String</td><td>1</td><td>Min 1 - Max 32</td>
       <td>N/A</td><td>Mapeo</td><td>Identificador único de la transacción</td><td></td><td>1769714479074</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusCode</td><td>String</td><td>1</td><td>Min: 1 - Max: 9</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusCode</td><td>String</td><td>1</td><td>Min 1 - Max 9</td>
       <td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/ServerStatusCode</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 10</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/ServerStatusCode</td><td>String</td><td>0..1</td><td>Min 1 - Max 10</td>
       <td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/Severity</td><td>String</td><td>1</td><td>Min: 4 - Max: 7</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/Severity</td><td>String</td><td>1</td><td>Min 4 - Max 7</td>
       <td>N/A</td><td>Constante</td><td>Severidad</td><td></td><td>Info</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusDesc</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 100</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusDesc</td><td>String</td><td>0..1</td><td>Min 1 - Max 100</td>
       <td>N/A</td><td>Constante</td><td>Resultado</td><td></td><td>Transaccion Exitosa</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusCode</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 9</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusCode</td><td>String</td><td>0..1</td><td>Min 1 - Max 9</td>
       <td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 10</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td><td>String</td><td>0..1</td><td>Min 1 - Max 10</td>
       <td>N/A</td><td>Constante</td><td>Código de respuesta</td><td></td><td>0</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/Severity</td><td>String</td><td>0..1</td><td>Min: 4 - Max: 7</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/Severity</td><td>String</td><td>0..1</td><td>Min 4 - Max 7</td>
       <td>N/A</td><td>Constante</td><td>Severidad</td><td></td><td>Info</td>
     </tr>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 100</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td><td>String</td><td>0..1</td><td>Min 1 - Max 100</td>
       <td>N/A</td><td>Constante</td><td>Resultado</td><td></td><td>Transaccion Exitosa</td>
     </tr>
     <tr>
@@ -357,47 +357,47 @@ ESB</th>
     </tr>
     <tr>
       <td>contact_id</td><td>Integer</td><td>1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/ContactId</td><td>Integer</td><td>1</td><td>Min: 1 - Max: 9999999999</td>
+      <td>UpdateContactAccountResponse/ContactInfo/ContactId</td><td>Integer</td><td>1</td><td>Min 1 - Max 9999999999</td>
       <td>N/A</td><td>Mapeo</td><td>Id del contacto</td><td></td><td>10</td>
     </tr>
   <tr>
       <td>contact/contact_info/name</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/ContactName</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 99</td>
+      <td>UpdateContactAccountResponse/ContactInfo/ContactName</td><td>String</td><td>0..1</td><td>Min 1 - Max 99</td>
       <td>N/A</td><td>Mapeo</td><td>Nombre del contacto</td><td></td><td>Alexander</td>
     </tr>
     <tr>
       <td>contact/contact_info/nickname</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/NickName</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 99</td>
+      <td>UpdateContactAccountResponse/ContactInfo/NickName</td><td>String</td><td>0..1</td><td>Min 1 - Max 99</td>
       <td>N/A</td><td>Mapeo</td><td>Alias del contacto</td><td></td><td>AlexG</td>
     </tr>
     <tr>
       <td>contact_info/id_type</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/GovIssueIdentType</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 9</td>
+      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/GovIssueIdentType</td><td>String</td><td>0..1</td><td>Min 1 - Max 9</td>
       <td>N/A</td><td>Mapeo</td><td>Tipo de identificación del contacto</td><td></td><td>CC</td>
     </tr>
     <tr>
       <td>contact/contact_info/id_number</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/IdentSerialNum</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 20</td>
+      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/IdentSerialNum</td><td>String</td><td>0..1</td><td>Min 1 - Max 20</td>
       <td>N/A</td><td>Mapeo</td><td>Número de identificación del contacto</td><td>identificationNumber</td><td>1040735986</td>
     </tr>
     <tr>
       <td>contact/account/account_number</td><td>String</td><td>1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/AcctId</td><td>String</td><td>1</td><td>Min: 1 - Max: 25</td>
+      <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/AcctId</td><td>String</td><td>1</td><td>Min 1 - Max 25</td>
       <td>N/A</td><td>Mapeo</td><td>Número de cuenta del contacto</td><td>accountNumber</td><td>500217098555</td>
     </tr>
     <tr>
       <td>contact/account/account_type</td><td>String</td><td>1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/AcctType</td><td>String</td><td>1</td><td>Min: 1 - Max: 3</td>
+      <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/AcctType</td><td>String</td><td>1</td><td>Min 1 - Max 3</td>
       <td>N/A</td><td>Mapeo</td><td>Tipo de cuenta destino</td><td></td><td>AHO</td>
     </tr>
     <tr>
       <td>contact/bank/bank_code</td><td>String</td><td>1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/BankId</td><td>String</td><td>1</td><td>Min: 1 - Max: 9</td>
+      <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/BankId</td><td>String</td><td>1</td><td>Min 1 - Max 9</td>
       <td>N/A</td><td>Mapeo</td><td>Código del banco destino.</td><td></td><td>2</td>
     </tr>
     <tr>
       <td>contact/bank/bank_name</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 99</td>
+      <td>UpdateContactAccountResponse/ContactInfo/DepAcctIdTo/DepAcctId/BankInfo/Name</td><td>String</td><td>0..1</td><td>Min 1 - Max 99</td>
       <td>N/A</td><td>Mapeo</td><td>Nombre del banco destino.</td><td></td><td>BANCO POPULAR</td>
     </tr>
     <tr>
