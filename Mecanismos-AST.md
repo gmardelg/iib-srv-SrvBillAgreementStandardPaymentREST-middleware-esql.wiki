@@ -362,7 +362,7 @@ ESB</th>
     </tr>
   <tr>
       <td>contact/contact_info/name</td><td>Integer</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/Contactname</td><td>String</td><td>0..1</td><td>N/A</td>
+      <td>UpdateContactAccountResponse/ContactInfo/Contactname</td><td>String</td><td>0..1</td><td>Minimun 1 - Max: 12</td>
       <td>N/A</td><td>Mapeo</td><td>Nombre del contacto</td><td></td><td>Alexander</td>
     </tr>
     <tr>
@@ -372,12 +372,12 @@ ESB</th>
     </tr>
     <tr>
       <td>contact_info/id_type</td><td>Integer</td><td>01</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/GovIssueIdentType</td><td>String</td><td>0..1</td><td>N/A</td>
+      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/GovIssueIdentType</td><td>String</td><td>0..1</td><td>Minimun 1 - Max: 12</td>
       <td>N/A</td><td>Mapeo</td><td>Tipo de identificación del contacto</td><td>identificationNumber</td><td>CC</td>
     </tr>
     <tr>
       <td>contact/contact_info/id_number</td><td>Integer</td><td>1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/IdentSerialNum</td><td>String</td><td>0..1</td><td>N/A</td>
+      <td>UpdateContactAccountResponse/ContactInfo/GovIssueIdent/IdentSerialNum</td><td>String</td><td>0..1</td><td>Minimun 1 - Max: 12</td>
       <td>N/A</td><td>Mapeo</td><td>Número de identificación del contacto</td><td>identificationNumber</td><td>1040735986</td>
     </tr>
     <tr>
