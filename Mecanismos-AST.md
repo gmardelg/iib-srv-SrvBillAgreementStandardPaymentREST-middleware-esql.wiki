@@ -77,7 +77,7 @@ AST</th>
       <td>header/X-IdentSerialNum</td>
       <td>String</td>
       <td>1</td>
-      <td>Min: 1 - Max: 20</td>
+      <td>Min 1 - Max 20</td>
       <td>X-User-ID</td>
       <td>String</td>
       <td>1</td>
