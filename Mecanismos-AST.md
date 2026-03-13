@@ -69,7 +69,7 @@ AST</th>
       <td>N/A</td>
       <td>UUID</td>
       <td>Función</td>
-      <td>Identificador único de la transacción enviado por el canal. Enviar como parámetro tipo Header</td>
+      <td> </td>
       <td></td>
       <td>6bbcc758-549f-4735-bdc8-e6efcabdc229</td>
     </tr>
@@ -84,7 +84,7 @@ AST</th>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td>Numero de identificacion de la persona que realiza la invocación. (Enviar como encabezado)</td>
+      <td> </td>
       <td></td>
       <td>1029309203</td>
     </tr>
@@ -99,7 +99,7 @@ AST</th>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td>Canal de atención (valor origen). Enviar como parámetro tipo Header</td>
+      <td> </td>
       <td></td>
       <td>BM</td>
     </tr>
@@ -114,7 +114,7 @@ AST</th>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td>Direccion IP de origen desde la cual se genera la solicitud. (Enviar como encabezado)</td>
+      <td></td>
       <td></td>
       <td>10.2.3.4</td>
     </tr>
@@ -129,7 +129,7 @@ AST</th>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td>Id de Contacto a actualizar. Enviar como parámetro tipo Path</td>
+      <td></td>
       <td></td>
       <td>10</td>
     </tr>
@@ -144,7 +144,7 @@ AST</th>
       <td>N/A</td>
       <td>N/A</td>
       <td>Mapeo</td>
-      <td>Tipo de identificación del contacto</td>
+      <td></td>
       <td></td>
       <td>CC</td>
     </tr>
