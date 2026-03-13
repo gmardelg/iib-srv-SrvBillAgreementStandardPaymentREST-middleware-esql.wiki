@@ -112,7 +112,7 @@ AST</th>
       <td>String</td>
       <td>11</td>
       <td>N/A</td>
-      <td>N/A</td>
+      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
       <td>Mapeo</td>
       <td>Direccion IP de origen desde la cual se genera la solicitud. (Enviar como encabezado)</td>
       <td></td>
