@@ -305,7 +305,7 @@ ESB</th>
 </thead>
 <tbody>
 <tr>
-<td>X-Rquid</td><td>String</td><td>N/A</td><td>N/A</td>
+<td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
 <td>header/X-RqUID</td><td>String</td><td>1</td><td>Min 1 - Max 32</td>
 <td>N/A</td><td>Mapeo</td><td>Identificador único de la transacción</td><td></td><td>1769714479074</td>
 </tr>
