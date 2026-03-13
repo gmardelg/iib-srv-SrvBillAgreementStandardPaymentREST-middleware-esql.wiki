@@ -82,7 +82,7 @@ AST</th>
       <td>Int</td>
       <td>13</td>
       <td>N/A</td>
-      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
+      <td>N/A</td>
       <td>Mapeo</td>
       <td>Numero de identificacion de la persona que realiza la invocación. (Enviar como encabezado)</td>
       <td></td>
@@ -97,7 +97,7 @@ AST</th>
       <td>String</td>
       <td>12</td>
       <td>N/A</td>
-      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
+      <td>N/A</td>
       <td>Mapeo</td>
       <td>Canal de atención (valor origen). Enviar como parámetro tipo Header</td>
       <td></td>
@@ -112,7 +112,7 @@ AST</th>
       <td>String</td>
       <td>11</td>
       <td>N/A</td>
-      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
+      <td>N/A</td>
       <td>Mapeo</td>
       <td>Direccion IP de origen desde la cual se genera la solicitud. (Enviar como encabezado)</td>
       <td></td>
@@ -127,7 +127,7 @@ AST</th>
       <td>Int</td>
       <td>10</td>
       <td>N/A</td>
-      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
+      <td>N/A</td>
       <td>Mapeo</td>
       <td>Id de Contacto a actualizar. Enviar como parámetro tipo Path</td>
       <td></td>
@@ -142,7 +142,7 @@ AST</th>
       <td>String</td>
       <td>9</td>
       <td>N/A</td>
-      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
+      <td>N/A</td>
       <td>Mapeo</td>
       <td>Tipo de identificación del contacto</td>
       <td></td>
@@ -172,7 +172,7 @@ AST</th>
       <td>Int</td>
       <td>7</td>
       <td>N/A</td>
-      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
+      <td>N/A</td>
       <td>Mapeo</td>
       <td>Nombre del contacto</td>
       <td></td>
@@ -187,7 +187,7 @@ AST</th>
       <td>boolean</td>
       <td>6</td>
       <td>N/A</td>
-      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td>
+      <td>N/A</td>
       <td>Mapeo</td>
       <td>Alias del contacto</td>
       <td></td>
@@ -357,7 +357,7 @@ ESB</th>
     <tr>
       <td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td>
       <td>UpdateContactAccountResponse/MsgRsHdr/Status/EndDt</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>yyyy-MM-ddTHH:mm:ss.SSSS</td><td>Función</td><td>Fecha y hora actuales generadas por el BUS</td><td></td>
+      <td>N/A</td><td>Función</td><td>Fecha y hora actuales generadas por el BUS</td><td></td>
       <td>2026-01-29 14:21:19.065410</td>
     </tr>
     <tr>
