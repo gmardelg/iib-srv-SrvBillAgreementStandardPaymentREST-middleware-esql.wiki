@@ -442,47 +442,47 @@ ESB</th>
   <tbody>
     <tr>
       <td>X-Rquid</td><td>String</td><td>1</td><td>N/A</td>
-      <td>header/X-RqUID</td><td>String</td><td>1</td><td>Min: 1 - Max: 32</td>
+      <td>header/X-RqUID</td><td>String</td><td>1</td><td>Min 1 - Max 32</td>
       <td>N/A</td><td>Mapeo</td><td>Identificador único de la transacción. Tomado del cambo de encabezado HTTP X-RqUID generado al invocar la transacción</td><td></td><td>1752092880322</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>String</td><td>1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusCode</td><td>String</td><td>1</td><td>Min: 1 - Max: 9</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusCode</td><td>String</td><td>1</td><td>Min 1 - Max 9</td>
       <td>N/A</td><td>Reglas condicionales</td><td>Codigo_Respuesta. Enviar "100" si no existe homologación</td><td></td><td>100</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/ServerStatusCode</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 10</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/ServerStatusCode</td><td>String</td><td>0..1</td><td>Min 1 - Max 10</td>
       <td>N/A</td><td>Mapeo</td><td>Codigo_Respuesta_del_backend</td><td></td><td>404</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>String</td><td>1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/Severity</td><td>String</td><td>1</td><td>Min: 4 - Max: 7</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/Severity</td><td>String</td><td>1</td><td>Min 4 - Max 7</td>
       <td>N/A</td><td>Homologación</td><td>Severidad_error. Se homologa el valor del campo origen</td><td></td><td>Error</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusDesc</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 100</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/StatusDesc</td><td>String</td><td>0..1</td><td>Min 1 - Max 100</td>
       <td>N/A</td><td>Homologación</td><td>Mensaje_Respuesta</td><td></td><td>No es posible procesar la transacción. Comuníquese con la Entidad.</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusCode</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 9</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusCode</td><td>String</td><td>0..1</td><td>Min 1 - Max 9</td>
       <td>N/A</td><td>Homologación</td><td>Codigo_Respuesta</td><td></td><td>100</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 10</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/ServerStatusCode</td><td>String</td><td>0..1</td><td>Min 1 - Max 10</td>
       <td>N/A</td><td>Mapeo</td><td>Codigo_Respuesta</td><td></td><td>404</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Code"</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/Severity</td><td>String</td><td>0..1</td><td>Min: 4 - Max: 7</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/Severity</td><td>String</td><td>0..1</td><td>Min 4 - Max 7</td>
       <td>N/A</td><td>Homologación</td><td>Severidad_error. Se homologa el valor del campo origen</td><td></td><td>Error</td>
     </tr>
     <tr>
       <td>HTTPResponseHeader/"X-Original-HTTP-Status-Line ó JSON/Data/status</td><td>String</td><td>0..1</td><td>N/A</td>
-      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td><td>String</td><td>0..1</td><td>Min: 1 - Max: 100</td>
+      <td>UpdateContactAccountResponse/MsgRsHdr/Status/AdditionalStatus/StatusDesc</td><td>String</td><td>0..1</td><td>Min 1 - Max 100</td>
       <td>N/A</td><td>Reglas condicionales</td><td>Mensaje de respuesta de AST o el Mensaje_Respuesta homologado (status)</td><td></td><td>El contacto con id: 12 no fue encontrado</td>
     </tr>
     <tr>
