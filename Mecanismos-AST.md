@@ -5,7 +5,7 @@
 ## Informacion Mensajeria
 | No. | Nombre Servicio | Descripción Interfaz | Canal | Proveedor | Nombre Operación | Dominio |
 | --- | --------------- | -------------------- | ----- | --------- | ---------------- | ------- |
-| 1   | WalletViabilityDebitcard | Orquestar el proceso de Tokenización en tarjetas debito | BM | AST | WalletViabilityDebitcard | cardsManagement |
+| 1   | WalletViabilityDebitcard | Orquestar el proceso de Tokenización en tarjetas debito | BM | AST | WalletViabilityDebitcar | cardsManagement |
 
 
 ## Informacion del Legado
