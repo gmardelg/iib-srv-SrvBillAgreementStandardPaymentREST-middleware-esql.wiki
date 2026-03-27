@@ -70,7 +70,7 @@ runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvBillAgreementStandardPaymentREST.mq 
 1. Verificar que los dos scripts no generen errores.
 1. Descargar los archivos MQ-SrvBillAgreementStandardPaymentREST.log y Verify\_MQ-SrvBillAgreementStandardPaymentREST.log que se generan en el punto 2 como soporte de evidencias del despliegue.
 
-## Configuración Base de Datos
+## Configuracion Base de Datos
 
 N/A
 
