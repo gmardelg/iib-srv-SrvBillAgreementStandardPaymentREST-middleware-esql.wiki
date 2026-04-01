@@ -21,7 +21,7 @@
 
 | Contexto                | /api/transaction/post |
 | ----------------------- | ------------------------------------------- |
-| Seguridad               | N/A |
+| Seguridad               | Si aplica |
 | Nombre MPG/WSP          | mpg.sarlaft.customer.legacy.internal |
 | Internal/External       | Internal |
 | Contrato (WSDL/Swagger) | MPTransactionREST 536.yaml |
