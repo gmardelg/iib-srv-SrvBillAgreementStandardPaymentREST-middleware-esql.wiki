@@ -19,6 +19,12 @@
 
 ## Contexto de exposicion Backend
 
+| Contexto                | /api/transaction/post |
+| ----------------------- | ------------------------------------------- |
+| Seguridad               | Si aplica |
+| Nombre MPG/WSP          | mpg.sarlaft.customer.legacy.internal |
+| Internal/External       | Internal |
+| Contrato (WSDL/Swagger) | MPTransactionREST 536.yaml |
 
 
 ## Mapeos
